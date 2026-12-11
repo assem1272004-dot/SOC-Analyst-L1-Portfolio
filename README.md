@@ -1,50 +1,52 @@
-SOC Analyst L1 Portfolio
+# SOC Analyst L1 Portfolio
 
-Welcome to my SOC Analyst Level 1 learning portfolio!
+Welcome to my SOC Analyst Level 1 learning portfolio.
 
-This repository documents my journey toward becoming a SOC Analyst, including my learning notes, security concepts, practical exercises, and incident investigation reports.
+This repository documents my learning journey through the TryHackMe SOC Analyst Level 1 pathway, including technical notes, security concepts, investigation scenarios, and practical exercises.
 
-Learning Platform
+## Learning Platform
 
-- TryHackMe – SOC Analyst Level 1 Path
+- TryHackMe – SOC Analyst Level 1
 
-Learning Progress
+## Learning Progress
 
-Section 1 – Blue Team Introduction
-
-Status: Completed
+### Section 01 – Blue Team Introduction
+**Status: Completed**
 
 Topics covered:
-
 - SOC Role in the Blue Team
 - Humans as Attack Vectors
 - Systems as Attack Vectors
-- Developing a SOC Analyst Mindset
 
-Upcoming Learning Areas
+[Explore Section 01](Section-01-Blue-Team-Introduction/)
 
-- Security Monitoring
-- Log Analysis
-- SIEM Fundamentals
-- Threat Detection
-- Incident Investigation
-- Incident Response
+### Section 02 – SOC Operations
+**Status: Completed**
 
-Practical Experience
+Topics covered:
+- SOC L1 Alert Triage
+- SOC L1 Alert Reporting
+- SOC Workbooks and Lookups
+- SOC Metrics and Objectives
+- Introduction to Phishing
 
-This section will contain hands-on labs, investigation exercises, and technical walkthroughs as I progress through the learning path.
+[Explore Section 02](Section-02-SOC-Operations/)
 
-Incident Reports
+## Portfolio Structure
 
-A collection of documented security investigation scenarios, including:
+- `Section-01-Blue-Team-Introduction/` – Blue Team fundamentals.
+- `Section-02-SOC-Operations/` – SOC operations and investigation concepts.
+- `Hands-on-Labs/` – Practical exercises and lab documentation.
+- `Incident-Reports/` – Documented investigation scenarios and reports.
 
-- Alert Analysis
-- Evidence Collection
-- Investigation Findings
-- Recommended Actions
+## Practical Experience
 
-My Goal
+This portfolio will include practical exercises and investigation scenarios as I progress through the learning path.
 
-My goal is to develop the technical knowledge and practical skills required to work as a SOC Analyst L1.
+Learning notes and hypothetical scenarios are distinguished from exercises performed in real lab environments.
 
-Learn. Practice. Investigate. Improve.
+## My Goal
+
+My goal is to develop the technical knowledge, analytical mindset, and practical skills required to work as a SOC Analyst L1.
+
+**Learn. Practice. Investigate. Improve.**
