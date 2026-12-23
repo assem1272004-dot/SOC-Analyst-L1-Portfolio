@@ -32,6 +32,27 @@ Topics covered:
 
 [Explore Section 02](Section-02-SOC-Operations/)
 
+## Section 3 – SIEM, EDR & SOAR
+
+**Status: Completed**
+
+Completed the third section of the TryHackMe SOC Analyst Level 1 learning path.
+
+### Topics Covered
+- Endpoint Detection and Response (EDR)
+- Security Information and Event Management (SIEM)
+- Introduction to Splunk
+- Splunk Search Processing Language (SPL)
+- Incident Handling with Splunk
+- Security Orchestration, Automation and Response (SOAR)
+- Elastic Stack Fundamentals
+
+### Documentation
+- [Section 3 README](Section-03-SIEM-EDR-SOAR/README.md)
+- [Learning Notes](Section-03-SIEM-EDR-SOAR/Learning-Notes.md)
+
+I documented the key concepts and technologies covered throughout this section as part of my SOC Analyst L1 learning journey.
+
 ## Portfolio Structure
 
 - `Section-01-Blue-Team-Introduction/` – Blue Team fundamentals.
