@@ -1,45 +1,42 @@
-Section 04 – Threat Intelligence & Adversary Behavior
+Section 04 – Threat Intelligence
 
 Overview
 
-This section focuses on understanding cyber threats, analyzing adversary behavior, and learning how attackers plan and execute their operations.
+This section focuses on understanding how threat intelligence helps security teams analyze adversaries, recognize attack patterns, and improve threat detection and response.
 
-Throughout this section, I explored several threat intelligence concepts and frameworks that help security analysts identify, understand, and investigate cyber attacks.
+Throughout this section, I studied different threat intelligence concepts and frameworks used by SOC analysts to understand attacker behavior and investigate security incidents.
 
-Completed TryHackMe Rooms
+Completed Rooms
 
-- Pyramid of Pain
-- Cyber Kill Chain
-- Unified Kill Chain
-- MITRE ATT&CK
+1. Pyramid of Pain – Understanding the different types of Indicators of Compromise (IOCs) and how difficult they are for attackers to change.
+2. Cyber Kill Chain – Learning the stages of a cyberattack and how defenders can detect and disrupt attacks.
+3. Unified Kill Chain – Understanding the broader phases and activities involved in cyber intrusions.
+4. MITRE ATT&CK – Learning how to classify adversary tactics, techniques, and procedures (TTPs).
 
-Key Learning Objectives
+Practical Challenges
 
-- Understanding Threat Intelligence and Indicators of Compromise (IOCs).
-- Learning how to prioritize threat indicators using the Pyramid of Pain.
-- Understanding the different stages of a cyber attack through the Cyber Kill Chain.
-- Exploring the Unified Kill Chain framework.
-- Understanding adversary tactics, techniques, and procedures (TTPs).
-- Learning how MITRE ATT&CK helps security analysts understand and detect adversary behavior.
+In addition to the main learning rooms, I completed these practical challenges:
 
-Practical Knowledge
+- Summit – TryHackMe practical challenge.
+- Eviction – TryHackMe practical challenge.
 
-During this section, I developed a better understanding of how SOC analysts can use threat intelligence and attack frameworks to:
+Detailed technical walkthroughs can be added separately when the investigation steps and evidence are available.
 
-- Analyze suspicious activities.
-- Identify attacker behaviors and techniques.
-- Understand attack progression.
-- Correlate security events with known adversary techniques.
-- Improve threat detection and investigation.
+Key Skills & Knowledge
 
-Key Takeaways
+- Understanding Threat Intelligence concepts.
+- Identifying and analyzing Indicators of Compromise (IOCs).
+- Understanding attacker behavior and attack stages.
+- Mapping adversary activities to MITRE ATT&CK.
+- Applying threat intelligence concepts to security investigations.
+- Developing an analytical mindset for SOC operations.
 
-Threat intelligence is not just about collecting malicious IP addresses, domains, or file hashes. It is also about understanding how attackers operate, identifying their techniques, and using that knowledge to improve detection and incident investigation.
+Main Takeaway
 
-Learning Platform
+Threat intelligence helps SOC analysts move beyond simply reacting to alerts. By understanding attacker behavior, recognizing patterns, and using frameworks such as MITRE ATT&CK, analysts can investigate threats more effectively and improve detection capabilities.
 
-TryHackMe – SOC Analyst Level 1 Learning Path
+Progress
 
-Status
-
-Completed
+- Section: 04 – Threat Intelligence
+- Platform: TryHackMe
+- Status: Completed
